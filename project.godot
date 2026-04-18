@@ -1,0 +1,37 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="New game mobile"
+config/features=PackedStringArray("4.6", "Mobile")
+config/icon="res://icon.svg"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[display]
+
+display/window/size/viewport_width=1080
+display/window/size/viewport_height=1920
+display/window/stretch/mode="viewport"
+display/window/stretch/aspect="keep"
+
+[input]
+
+input/enable_emulate_touch=true
+
+[rendering]
+
+; rendering/renderer/rendering_method="gl_compatibility"  # для широкой совместимости
+rendering/quality/filters/use_taa=false  # экономия производительности
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"
